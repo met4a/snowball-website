@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Code signing policy - Snowball Client</title>
+    <meta name="theme-color" content="#05070a" />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <link rel="stylesheet" href="styles.css?v=9" />
+    <script>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <!-- Publish this page only after SignPath Foundation approves the project. -->
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-in">
+        <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="26" height="26" />SNOWBALL <span>CLIENT</span></a>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#try">Try it</a>
+          <a href="index.html#launcher">Launcher</a>
+          <a href="store.html">Snowball+</a>
+          <a href="index.html#faq">FAQ</a>
+        </nav>
+        <a class="btn primary sm header-cta" href="index.html#download">Download</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="main" class="wrap narrow doc">
+      <h1>Code signing policy</h1>
+      <p class="updated">Last updated 14 September 2026</p>
+
+      <p>Free code signing provided by <a href="https://signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>.</p>
+
+      <h2>What is signed</h2>
+      <p>The Snowball Client launcher installers for Windows (<code>SnowballClient-*-setup.exe</code> and <code>SnowballClient-*-portable.exe</code>). They are built from the public source code at <a href="https://github.com/met4a/snowball-client">github.com/met4a/snowball-client</a> by GitHub Actions, and only those builds are signed.</p>
+
+      <h2>Team roles</h2>
+      <ul>
+        <li>Committers and reviewers: <a href="https://github.com/met4a">met4a</a></li>
+        <li>Approvers (release signing): <a href="https://github.com/met4a">met4a</a></li>
+      </ul>
+      <p>All team members use multi-factor authentication for GitHub and SignPath.</p>
+
+      <h2>Privacy</h2>
+      <p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. To install and run Minecraft it connects to Microsoft and Xbox services for sign-in, and downloads game files, Java, mod loaders and mods from Mojang, FabricMC, QuiltMC, MinecraftForge, NeoForged and Modrinth. See the <a href="privacy.html">privacy policy</a> for details.</p>
+
+      <h2>Uninstalling</h2>
+      <p>The installer version can be removed from Windows Settings &gt; Apps. The portable version is a single file you can delete. Game files and settings live in <code>%APPDATA%\SnowballClientLauncher</code>.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="26" height="26" />SNOWBALL <span>CLIENT</span></a>
+            <p>A free Minecraft launcher with its own client built in.</p>
+          </div>
+          <div class="footer-col">
+            <p class="footer-h">Product</p>
+            <ul>
+              <li><a href="index.html#download">Download</a></li>
+              <li><a href="index.html#try">Try the menu</a></li>
+              <li><a href="index.html#features">Features</a></li>
+              <li><a href="store.html">Snowball+</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-h">Project</p>
+            <ul>
+              <li><a href="https://github.com/met4a/snowball-website/releases">Releases</a></li>
+              <li><a href="https://github.com/met4a/snowball-client/blob/main/CHANGELOG.md">Changelog</a></li>
+              <li><a href="https://github.com/met4a/snowball-client">Source</a></li>
+              <li><a href="index.html#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-h">Legal</p>
+            <ul>
+              <li><a href="privacy.html">Privacy</a></li>
+              <li><a href="terms.html">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Snowball Client.</p>
+          <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site.js?v=3" defer></script>
+  </body>
+</html>
