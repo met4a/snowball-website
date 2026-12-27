@@ -1,0 +1,1 @@
+import{t}from"./preload-helper.DujfdzVc.js";if(document.getElementById(`demo`)){let e=()=>{t(()=>import(`./demo.0Endwk3u.js`),[])};addEventListener(`load`,()=>setTimeout(()=>`requestIdleCallback`in window?requestIdleCallback(e,{timeout:2e3}):e(),1200),{once:!0})}
