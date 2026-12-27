@@ -29,7 +29,7 @@
 
     <main id="main" class="wrap narrow doc">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated 27 October 2026</p>
+      <p class="updated">Last updated 27 December 2026</p>
 
       <p>This policy explains what the Snowball Client launcher and the Snowball Client mod do with your information. In short: we do not run accounts, analytics or tracking. The only things that reach Snowball's own server are listed below, and they are there so chat, Snowball badges and Snowball+ work.</p>
 
@@ -50,21 +50,25 @@
       <ul>
         <li>You sign in on Microsoft's own login page. Snowball Client never sees your email password.</li>
         <li>Microsoft gives the launcher sign-in tokens. They are used only to sign in to Xbox Live and Minecraft services so you can play.</li>
-        <li>The long-lived refresh token is stored on your computer, encrypted with your operating system's secure storage. Short-lived access tokens are kept in memory only.</li>
+        <li>The tokens are stored on your computer. On Windows they are encrypted, so only your Windows account can read them.</li>
         <li>Your Minecraft username and account ID are stored locally so the launcher can show your account.</li>
         <li>Removing an account in Settings deletes its stored token. Microsoft's handling of your sign-in is covered by the Microsoft Privacy Statement.</li>
       </ul>
 
       <h2>Data stored on your computer</h2>
-      <p>The launcher keeps instances, settings, logs, downloaded game files and account information in its data folder (on Windows, <code>%APPDATA%\SnowballClientLauncher</code>). Logs never contain passwords or tokens. You can delete this folder at any time.</p>
+      <p>The launcher keeps instances, settings, logs, downloaded game files and account information in its data folder (on Windows, <code>%APPDATA%\SnowballClient\Launcher</code>, and <code>%APPDATA%\SnowballClientLauncher</code> for launchers before 3.0). Logs never contain passwords or tokens. You can delete this folder at any time.</p>
 
       <h2>Services the app connects to</h2>
       <p>To install and run the game, the launcher downloads files directly from these services, which receive your IP address as part of any normal web request:</p>
       <ul>
         <li>Microsoft, Xbox Live and Minecraft services (sign-in)</li>
         <li>Mojang (Minecraft versions, libraries, assets and Java runtimes)</li>
-        <li>FabricMC, QuiltMC, MinecraftForge and NeoForged (mod loaders)</li>
+        <li>FabricMC, Legacy Fabric, QuiltMC, MinecraftForge and NeoForged (mod loaders)</li>
+        <li>Adoptium, Azul and Microsoft (other Java runtimes)</li>
+        <li>GitHub (launcher updates)</li>
         <li>Modrinth (Fabric API, optimisation mods, the mod browser, and the mod check, which sends only each mod's SHA-1 fingerprint, never the file)</li>
+        <li>CurseForge, only when you add your own key for it</li>
+        <li>mclo.gs, only when you choose to upload a log. Anyone with the link can read an uploaded log.</li>
         <li>Discord, on your own computer only, when Discord presence is switched on: never your account, your files, IP addresses or private server addresses</li>
       </ul>
       <p>Each service handles requests under its own privacy policy.</p>
